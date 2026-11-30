@@ -877,6 +877,9 @@
             "conflict": {
                 "phpunit/phpunit": "<=7.5 || >=14"
             },
+            "conflict": {
+                "phpunit/phpunit": "<=7.5 || >=14"
+            },
             "require-dev": {
                 "doctrine/coding-standard": "^9 || ^12 || ^14",
                 "phpstan/phpstan": "1.4.10 || 2.1.30",

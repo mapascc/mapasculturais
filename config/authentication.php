@@ -1,11 +1,10 @@
 <?php
 return [
-    /*
     'auth.provider' => 'Fake',
     'auth.config' => [],
-     */
 
     // https://github.com/kterva/MultipleLocalAuth
+    /*
     'auth.provider' => '\MultipleLocalAuth\Provider',
 
     'auth.config' => [
@@ -40,7 +39,7 @@ return [
             ]
         ]
     ]
-
+    */
     /*
     //Example Authentik
     auth.provider' => 'MapasCulturais\AuthProviders\OpauthAuthentik',
